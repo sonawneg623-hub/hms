@@ -14,3 +14,13 @@ Sign-up is disabled. In Console > Cognito > User pools, create a user, then add 
 ## Local dev
 npm install && npx ampx sandbox   # in one terminal (creates a personal cloud backend)
 npm run dev                        # in another
+
+## Demo logins (created automatically on deploy)
+| Role      | Email                      | Password        |
+|-----------|----------------------------|-----------------|
+| ADMIN     | admin@hospital.example     | Admin@12345     |
+| DOCTOR    | doctor@hospital.example    | Doctor@12345    |
+| RECEPTION | reception@hospital.example | Reception@12345 |
+
+Change these in `amplify/backend.ts` (and in Cognito) before any real use.
+Do not commit `amplify_outputs.json`; Amplify generates it during the build.
